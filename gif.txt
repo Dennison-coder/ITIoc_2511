@@ -1,0 +1,2 @@
+gif config --global user.name "Dennison"
+gif config --global user.email "rlawlsrl18@gmail.com"
